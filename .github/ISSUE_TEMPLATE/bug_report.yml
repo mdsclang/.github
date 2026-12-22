@@ -1,0 +1,32 @@
+name: Bug Report
+description: Report incorrect parsing, formatting, or compiler behavior in mdsc.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: mdsc Version / Commit
+      placeholder: e.g. v0.1.0-dev
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Minimal `.mds` Input
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Output / Error
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Output
+      render: markdown
+    validations:
+      required: true
