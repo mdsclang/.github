@@ -10,7 +10,7 @@
 |---|---|---|
 | [`mdsc`](https://github.com/mdsclang/mdsc) | In development | Zero-dependency Go 1.24 compiler (`mdsc build`, `mdsc check`) |
 | `spec` | Planned | Formal `.mds` grammar and language specification |
-| `vscode-mdsc` | Planned | Syntax highlighting and editor support for VS Code |
+| [`vscode-mdsc`](https://github.com/mdsclang/vscode-mdsc) | In development | Syntax highlighting and editor support for VS Code |
 
 ## Why `.mds`?
 
